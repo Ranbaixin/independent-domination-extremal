@@ -1,0 +1,10 @@
+name = "maxInd"
+version = "1.0.0"
+defaultTargets = ["Solution", "Challenge"]
+
+[[lean_lib]]
+name = "Solution"
+roots = ["Basic", "Arithmetic", "Pair", "Mantel", "Degree", "Count", "Upper", "Grid", "GridTags", "GridEnum", "GridConnected", "GridDegree", "GridLower", "Sharp", "FortyFive", "LocalCut", "LocalGraph", "SmallArithmetic", "Minimum", "Solution"]
+
+[[lean_lib]]
+name = "Challenge"

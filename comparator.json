@@ -1,0 +1,17 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "MaxInd.upperBound",
+    "MaxInd.attainment",
+    "MaxInd.exactOrders",
+    "MaxInd.belowFortyFive",
+    "MaxInd.firstExample",
+    "MaxInd.atFortyFive"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}
